@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there👋, I'm Patrick Maina
 
-<!--
-**Patricknmaina/Patricknmaina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- I'm an Embedded Systems Engineer working on CubeSat satellite technology. My work spans hardware design, firmware development, and subsystem engineering acros Electrical Power Subsystem (EPS), On-Board Computer (OBC), and Payload subsystems.
 
-Here are some ideas to get you started:
+- I design and fabricate custom PCBs, and build firmware for embedded platforms, primarily around the **ESP32-S3** ecosystem, using PlatformIO.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I also develop Machine Learning and Deep Learning algorithms that tackle real-world challenges, including:
+    - **Agriculture** — building [Kilimo AI](https://kilimo-ai-gilt.vercel.app/), an AI-powered agricultural advisory and market platform with a WhatsApp/PostgreSQL backend
+    - Satellite Data Processing
+    - Forestry
+    - etc.
+
+- My primary interests and areas of active work include:
+    - **Embedded ML** — running models on microcontrollers using TFLite Micro, Edge Impulse, and ESP-DL
+    - **FPGA Integration**
+    - **LLM Fine-Tuning** for low-resource applications
+    - **Data Engineering**
+
+- I'm currently working at the intersection of Embedded Systems and Machine Learning, developing efficient algorithms that can run on low-resource, low-power systems; from CubeSat subsystems to microcontroller-based edge devices.
+
+### How to reach me:
+- Email: patrickmaina364@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/patricknmaina/)
