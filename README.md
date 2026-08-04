@@ -11,7 +11,7 @@
     - etc.
 
 - My primary interests and areas of active work include:
-    - **Embedded ML** — running models on microcontrollers using TFLite Micro, Edge Impulse, and ESP-DL
+    - **Embedded ML**: running models on microcontrollers using TFLite Micro, Edge Impulse, and ESP-DL
     - **FPGA Integration**
     - **LLM Fine-Tuning** for low-resource applications
     - **Data Engineering**
