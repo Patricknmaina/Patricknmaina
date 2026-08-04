@@ -5,7 +5,7 @@
 - I design and fabricate custom PCBs, and build firmware for embedded platforms, primarily around the **ESP32-S3** ecosystem, using PlatformIO.
 
 - I also develop Machine Learning and Deep Learning algorithms that tackle real-world challenges, including:
-    - **Agriculture** — building [Kilimo AI](https://kilimo-ai-gilt.vercel.app/), an AI-powered agricultural advisory and market platform with a WhatsApp/PostgreSQL backend
+    - **Agriculture**: building [Kilimo AI](https://kilimo-ai-gilt.vercel.app/), an AI-powered agricultural advisory and market platform with a WhatsApp/PostgreSQL backend
     - Satellite Data Processing
     - Forestry
     - etc.
